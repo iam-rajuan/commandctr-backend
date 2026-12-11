@@ -5,9 +5,9 @@
   "description": "Production-grade modular backend foundation for Twinstr.",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && tsx watch -r tsconfig-paths/register src/server.ts",
-    "build": "node initiate && node initiate && node initiate && node initiate && node initiate && tsc --project tsconfig.json && tsc-alias -p tsconfig.json",
-    "start": "node initiate && node initiate && node initiate && node initiate && node initiate && node dist/server.js",
+    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && tsx watch -r tsconfig-paths/register src/server.ts",
+    "build": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && tsc --project tsconfig.json && tsc-alias -p tsconfig.json",
+    "start": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node dist/server.js",
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
